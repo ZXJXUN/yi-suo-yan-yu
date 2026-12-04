@@ -44,10 +44,10 @@ git clone https://github.com/ZXJXUN/yi-suo-yan-yu.git
 
 ## 实时更新
 
-维护者改完本地游戏后，在仓库目录运行：
+维护者改完桌面上的「一蓑烟雨-心智.html」后，在仓库目录（或本文件夹）运行：
 
 ```bash
-node sync.mjs          # 同步 index.html
+node sync.mjs          # 自动读取桌面最新主成品并同步为 index.html
 node sync.mjs --all    # 连满级版一起同步
 ```
 
